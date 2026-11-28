@@ -47,7 +47,8 @@ jobs:
       - run: |
           cp ./userspace/firmware/dvb-usb-lme2510c-dtmb-5300.fw ./dist/userspace/firmware/ && \
           cp ./userspace/run_lme2510_libusb.sh ./dist/userspace/ && \
-          cp ./userspace/lme2510_dtmb_libusb ./dist/userspace/
+          cp ./userspace/lme2510_dtmb_libusb ./dist/userspace/ && \
+          cp ./local-run-userspace.sh ./dist/
           
       - working-directory: dist
         run: |
